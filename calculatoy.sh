@@ -1,5 +1,4 @@
-this is my first code
-how it looks like
+Day -2
 
 #!/bin/bash
 
@@ -43,4 +42,6 @@ fi
 echo "Restarting service..."
 sudo systemctl restart nginx
 
-echo "Deployment completed."
+cho "Deployment completed."
+~
+
